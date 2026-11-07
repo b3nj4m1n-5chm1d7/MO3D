@@ -3,20 +3,16 @@
   "WorkspaceRootPath": "C:\\Users\\Desktop\\TPDV_MO3D_TP1_Schmidt\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{0A346643-60C7-C488-DB38-6F876E20FE25}|Assembly-CSharp.csproj|c:\\users\\desktop\\tpdv_mo3d_tp1_schmidt\\assets\\scripts\\rodolfoscript\\rodolfovictoria.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{0A346643-60C7-C488-DB38-6F876E20FE25}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\rodolfoscript\\rodolfovictoria.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{0A346643-60C7-C488-DB38-6F876E20FE25}|Assembly-CSharp.csproj|C:\\Users\\Desktop\\TPDV_MO3D_TP1_Schmidt\\assets\\scripts\\bolosscript\\pinosarray.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0A346643-60C7-C488-DB38-6F876E20FE25}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\bolosscript\\pinosarray.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{0A346643-60C7-C488-DB38-6F876E20FE25}|Assembly-CSharp.csproj|c:\\users\\desktop\\tpdv_mo3d_tp1_schmidt\\assets\\scripts\\rodolfoscript\\rodolfocamera.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{0A346643-60C7-C488-DB38-6F876E20FE25}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\rodolfoscript\\rodolfocamera.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{0A346643-60C7-C488-DB38-6F876E20FE25}|Assembly-CSharp.csproj|c:\\users\\desktop\\tpdv_mo3d_tp1_schmidt\\assets\\scripts\\bolosscript\\bolacontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0A346643-60C7-C488-DB38-6F876E20FE25}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\bolosscript\\bolacontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{0A346643-60C7-C488-DB38-6F876E20FE25}|Assembly-CSharp.csproj|C:\\Users\\Desktop\\TPDV_MO3D_TP1_Schmidt\\assets\\scripts\\rodolfoscript\\rodolfobehavior.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{0A346643-60C7-C488-DB38-6F876E20FE25}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\rodolfoscript\\rodolfobehavior.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{0A346643-60C7-C488-DB38-6F876E20FE25}|Assembly-CSharp.csproj|C:\\Users\\Desktop\\TPDV_MO3D_TP1_Schmidt\\assets\\scripts\\rodolfoscript\\rodolfoscript.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{0A346643-60C7-C488-DB38-6F876E20FE25}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\rodolfoscript\\rodolfoscript.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{0A346643-60C7-C488-DB38-6F876E20FE25}|Assembly-CSharp.csproj|c:\\users\\desktop\\tpdv_mo3d_tp1_schmidt\\assets\\scripts\\bolosscript\\controljuego.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0A346643-60C7-C488-DB38-6F876E20FE25}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\bolosscript\\controljuego.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -26,57 +22,46 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 0,
+          "SelectedChildIndex": 2,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "RodolfoVictoria.cs",
-              "DocumentMoniker": "C:\\Users\\Desktop\\TPDV_MO3D_TP1_Schmidt\\Assets\\Scripts\\RodolfoScript\\RodolfoVictoria.cs",
-              "RelativeDocumentMoniker": "Assets\\Scripts\\RodolfoScript\\RodolfoVictoria.cs",
-              "ToolTip": "C:\\Users\\Desktop\\TPDV_MO3D_TP1_Schmidt\\Assets\\Scripts\\RodolfoScript\\RodolfoVictoria.cs",
-              "RelativeToolTip": "Assets\\Scripts\\RodolfoScript\\RodolfoVictoria.cs",
-              "ViewState": "AgIAAA0AAAAAAAAAAAAgwCgAAAAAAAAAAAAAAA==",
+              "DocumentIndex": 2,
+              "Title": "ControlJuego.cs",
+              "DocumentMoniker": "C:\\Users\\Desktop\\TPDV_MO3D_TP1_Schmidt\\Assets\\Scripts\\BolosScript\\ControlJuego.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\BolosScript\\ControlJuego.cs",
+              "ToolTip": "C:\\Users\\Desktop\\TPDV_MO3D_TP1_Schmidt\\Assets\\Scripts\\BolosScript\\ControlJuego.cs",
+              "RelativeToolTip": "Assets\\Scripts\\BolosScript\\ControlJuego.cs",
+              "ViewState": "AgIAACYAAAAAAAAAAAAqwDkAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-10-31T00:03:47.856Z",
+              "WhenOpened": "2026-11-07T18:49:48.102Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 1,
-              "Title": "RodolfoCamera.cs",
-              "DocumentMoniker": "C:\\Users\\Desktop\\TPDV_MO3D_TP1_Schmidt\\Assets\\Scripts\\RodolfoScript\\RodolfoCamera.cs",
-              "RelativeDocumentMoniker": "Assets\\Scripts\\RodolfoScript\\RodolfoCamera.cs",
-              "ToolTip": "C:\\Users\\Desktop\\TPDV_MO3D_TP1_Schmidt\\Assets\\Scripts\\RodolfoScript\\RodolfoCamera.cs",
-              "RelativeToolTip": "Assets\\Scripts\\RodolfoScript\\RodolfoCamera.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAD4AAABSAAAAAAAAAA==",
+              "Title": "BolaController.cs",
+              "DocumentMoniker": "C:\\Users\\Desktop\\TPDV_MO3D_TP1_Schmidt\\Assets\\Scripts\\BolosScript\\BolaController.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\BolosScript\\BolaController.cs",
+              "ToolTip": "C:\\Users\\Desktop\\TPDV_MO3D_TP1_Schmidt\\Assets\\Scripts\\BolosScript\\BolaController.cs",
+              "RelativeToolTip": "Assets\\Scripts\\BolosScript\\BolaController.cs",
+              "ViewState": "AgIAAGIAAAAAAAAAAAAAAHoAAAAhAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-10-30T22:32:55.607Z",
+              "WhenOpened": "2026-11-07T18:22:21.509Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "RodolfoBehavior.cs",
-              "DocumentMoniker": "C:\\Users\\Desktop\\TPDV_MO3D_TP1_Schmidt\\Assets\\Scripts\\RodolfoScript\\RodolfoBehavior.cs",
-              "RelativeDocumentMoniker": "Assets\\Scripts\\RodolfoScript\\RodolfoBehavior.cs",
-              "ToolTip": "C:\\Users\\Desktop\\TPDV_MO3D_TP1_Schmidt\\Assets\\Scripts\\RodolfoScript\\RodolfoBehavior.cs",
-              "RelativeToolTip": "Assets\\Scripts\\RodolfoScript\\RodolfoBehavior.cs",
-              "ViewState": "AgIAACMAAAAAAAAAAAAwwBcAAABUAAAAAAAAAA==",
+              "DocumentIndex": 0,
+              "Title": "PinosArray.cs",
+              "DocumentMoniker": "C:\\Users\\Desktop\\TPDV_MO3D_TP1_Schmidt\\Assets\\Scripts\\BolosScript\\PinosArray.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\BolosScript\\PinosArray.cs",
+              "ToolTip": "C:\\Users\\Desktop\\TPDV_MO3D_TP1_Schmidt\\Assets\\Scripts\\BolosScript\\PinosArray.cs",
+              "RelativeToolTip": "Assets\\Scripts\\BolosScript\\PinosArray.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAAAB8AAAA5AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-10-30T19:50:25.751Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "RodolfoScript.cs",
-              "DocumentMoniker": "C:\\Users\\Desktop\\TPDV_MO3D_TP1_Schmidt\\Assets\\Scripts\\RodolfoScript\\RodolfoScript.cs",
-              "RelativeDocumentMoniker": "Assets\\Scripts\\RodolfoScript\\RodolfoScript.cs",
-              "ToolTip": "C:\\Users\\Desktop\\TPDV_MO3D_TP1_Schmidt\\Assets\\Scripts\\RodolfoScript\\RodolfoScript.cs",
-              "RelativeToolTip": "Assets\\Scripts\\RodolfoScript\\RodolfoScript.cs",
-              "ViewState": "AgIAAAcAAAAAAAAAAAA1wBcAAABGAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-10-30T19:39:07.088Z"
+              "WhenOpened": "2026-11-07T18:22:13.654Z",
+              "EditorCaption": ""
             }
           ]
         }
