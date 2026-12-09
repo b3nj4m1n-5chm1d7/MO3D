@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 96c7a2af8ea427b4fa04b1f6296a647f
+timeCreated: 1473867434
+licenseType: Store
+NativeFormatImporter:
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 13438
+  packageName: Game Template
+  packageVersion: 3.2
+  assetPath: Assets/GameTemplate/Materials/HDRIMaps/HDRI_STUDIO.mat
+  uploadId: 316568

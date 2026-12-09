@@ -1,0 +1,13 @@
+fileFormatVersion: 2
+guid: 1caafa50d8da43445ad3f81da0fa5db2
+NativeFormatImporter:
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 13438
+  packageName: Game Template
+  packageVersion: 3.2
+  assetPath: Assets/GameTemplate/Prefabs/Stairs/StairsRounded_size_x25_y15_z25.prefab
+  uploadId: 316568

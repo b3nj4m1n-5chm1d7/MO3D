@@ -1,0 +1,16 @@
+fileFormatVersion: 2
+guid: 4e58f9c41ec341242a0e0e37da366128
+timeCreated: 1492980587
+licenseType: Store
+NativeFormatImporter:
+  mainObjectFileID: 100100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 13438
+  packageName: Game Template
+  packageVersion: 3.2
+  assetPath: Assets/GameTemplate/Prefabs/Combined Elements/Cubes_1.prefab
+  uploadId: 316568

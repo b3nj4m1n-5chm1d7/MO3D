@@ -1,0 +1,13 @@
+fileFormatVersion: 2
+guid: ed05208a3d51c2544b4bd5357d96ae1c
+NativeFormatImporter:
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 13438
+  packageName: Game Template
+  packageVersion: 3.2
+  assetPath: Assets/GameTemplate/Prefabs/Ground/PlatformBooleanSquare_size_x7_y1_z7.prefab
+  uploadId: 316568

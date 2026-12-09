@@ -1,0 +1,19 @@
+fileFormatVersion: 2
+guid: 094b82a594267704f8e89d3a0fe18670
+timeCreated: 1492948034
+licenseType: Store
+MonoImporter:
+  serializedVersion: 2
+  defaultReferences: []
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 13438
+  packageName: Game Template
+  packageVersion: 3.2
+  assetPath: Assets/GameTemplate/Scripts/ShowFps.js
+  uploadId: 316568

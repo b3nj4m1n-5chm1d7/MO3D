@@ -1,0 +1,13 @@
+fileFormatVersion: 2
+guid: e8f04327fb0cfc549aa3d25e06a85c48
+ShaderImporter:
+  defaultTextures: []
+  userData: 
+  assetBundleName: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 13438
+  packageName: Game Template
+  packageVersion: 3.2
+  assetPath: Assets/GameTemplate/Effects/GlassRefraction/Shaders/GlassStainedBumpDistort.shader
+  uploadId: 316568

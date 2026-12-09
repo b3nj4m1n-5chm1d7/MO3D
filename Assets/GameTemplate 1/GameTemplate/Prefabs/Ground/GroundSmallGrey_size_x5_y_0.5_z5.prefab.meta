@@ -1,0 +1,13 @@
+fileFormatVersion: 2
+guid: c882a6aae81eae94797a115772e9a129
+NativeFormatImporter:
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 13438
+  packageName: Game Template
+  packageVersion: 3.2
+  assetPath: Assets/GameTemplate/Prefabs/Ground/GroundSmallGrey_size_x5_y_0.5_z5.prefab
+  uploadId: 316568

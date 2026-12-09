@@ -1,0 +1,13 @@
+fileFormatVersion: 2
+guid: ed41664bb846e9448822a9a58577baa6
+NativeFormatImporter:
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 13438
+  packageName: Game Template
+  packageVersion: 3.2
+  assetPath: Assets/GameTemplate/Prefabs/Walls/WallCorner.prefab
+  uploadId: 316568

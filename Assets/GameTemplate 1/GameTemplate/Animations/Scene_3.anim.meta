@@ -1,0 +1,16 @@
+fileFormatVersion: 2
+guid: 8afbfe08715e55645a3f558d7c0a7035
+timeCreated: 1492510856
+licenseType: Store
+NativeFormatImporter:
+  mainObjectFileID: 7400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 13438
+  packageName: Game Template
+  packageVersion: 3.2
+  assetPath: Assets/GameTemplate/Animations/Scene_3.anim
+  uploadId: 316568

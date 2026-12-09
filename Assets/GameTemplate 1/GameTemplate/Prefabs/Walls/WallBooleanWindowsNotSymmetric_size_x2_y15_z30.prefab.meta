@@ -1,0 +1,13 @@
+fileFormatVersion: 2
+guid: 9ef2596f5a2857946b22a3438712d829
+NativeFormatImporter:
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 13438
+  packageName: Game Template
+  packageVersion: 3.2
+  assetPath: Assets/GameTemplate/Prefabs/Walls/WallBooleanWindowsNotSymmetric_size_x2_y15_z30.prefab
+  uploadId: 316568

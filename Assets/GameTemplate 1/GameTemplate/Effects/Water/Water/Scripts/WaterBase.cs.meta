@@ -1,0 +1,16 @@
+fileFormatVersion: 2
+guid: 33403a9e1bf6bae45a6b0895ea27df92
+MonoImporter:
+  serializedVersion: 2
+  defaultReferences: []
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 13438
+  packageName: Game Template
+  packageVersion: 3.2
+  assetPath: Assets/GameTemplate/Effects/Water/Water/Scripts/WaterBase.cs
+  uploadId: 316568

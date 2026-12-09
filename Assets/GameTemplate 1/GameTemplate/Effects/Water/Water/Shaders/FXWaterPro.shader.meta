@@ -1,0 +1,13 @@
+fileFormatVersion: 2
+guid: f2185153db6a8f3498f0d733439c63bf
+ShaderImporter:
+  defaultTextures: []
+  userData: 
+  assetBundleName: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 13438
+  packageName: Game Template
+  packageVersion: 3.2
+  assetPath: Assets/GameTemplate/Effects/Water/Water/Shaders/FXWaterPro.shader
+  uploadId: 316568

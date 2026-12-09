@@ -1,0 +1,16 @@
+fileFormatVersion: 2
+guid: 24de4875126eb1741a4e1d6acaaa6160
+MonoImporter:
+  serializedVersion: 2
+  defaultReferences: []
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 13438
+  packageName: Game Template
+  packageVersion: 3.2
+  assetPath: Assets/GameTemplate/Effects/Water/Water/Scripts/MeshContainer.cs
+  uploadId: 316568

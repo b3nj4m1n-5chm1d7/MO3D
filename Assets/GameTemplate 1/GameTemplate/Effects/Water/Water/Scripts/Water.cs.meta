@@ -1,0 +1,16 @@
+fileFormatVersion: 2
+guid: 6185a998bc1deee4cb21dde482781852
+MonoImporter:
+  serializedVersion: 2
+  defaultReferences: []
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 13438
+  packageName: Game Template
+  packageVersion: 3.2
+  assetPath: Assets/GameTemplate/Effects/Water/Water/Scripts/Water.cs
+  uploadId: 316568

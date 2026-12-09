@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 1f02ca9db782b1145a189daee2ad78c1
+timeCreated: 1484665376
+licenseType: Store
+DefaultImporter:
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 13438
+  packageName: Game Template
+  packageVersion: 3.2
+  assetPath: Assets/GameTemplate/Scenes/Scene_6.unity
+  uploadId: 316568

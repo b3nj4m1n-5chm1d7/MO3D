@@ -1,0 +1,13 @@
+fileFormatVersion: 2
+guid: 4fc9e39dd6e385945ab36bb71f934e0a
+NativeFormatImporter:
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 13438
+  packageName: Game Template
+  packageVersion: 3.2
+  assetPath: Assets/GameTemplate/Prefabs/Walls/BigStrumpyWall_size_x2.5_y20_z50.prefab
+  uploadId: 316568

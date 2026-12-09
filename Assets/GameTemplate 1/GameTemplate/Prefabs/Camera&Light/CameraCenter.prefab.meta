@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 930e9ea3ad853d3429b13bebe7722c22
+timeCreated: 1431451546
+licenseType: Store
+NativeFormatImporter:
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 13438
+  packageName: Game Template
+  packageVersion: 3.2
+  assetPath: Assets/GameTemplate/Prefabs/Camera&Light/CameraCenter.prefab
+  uploadId: 316568

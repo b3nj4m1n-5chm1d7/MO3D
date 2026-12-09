@@ -1,0 +1,13 @@
+fileFormatVersion: 2
+guid: f5cfbee62ff0e1b458a5668ed4122410
+NativeFormatImporter:
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 13438
+  packageName: Game Template
+  packageVersion: 3.2
+  assetPath: Assets/GameTemplate/Prefabs/Ground/GroundBigOrange_size_x10_y_1_z10.prefab
+  uploadId: 316568

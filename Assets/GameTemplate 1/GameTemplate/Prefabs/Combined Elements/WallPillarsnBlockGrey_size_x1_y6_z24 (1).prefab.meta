@@ -1,0 +1,16 @@
+fileFormatVersion: 2
+guid: 21f490ed41340ec4f80aaf5fae22a64a
+timeCreated: 1492980709
+licenseType: Store
+NativeFormatImporter:
+  mainObjectFileID: 100100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 13438
+  packageName: Game Template
+  packageVersion: 3.2
+  assetPath: Assets/GameTemplate/Prefabs/Combined Elements/WallPillarsnBlockGrey_size_x1_y6_z24 (1).prefab
+  uploadId: 316568

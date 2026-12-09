@@ -1,0 +1,13 @@
+fileFormatVersion: 2
+guid: a8a7e237fcbb3e448a5d1ad13fd354b3
+NativeFormatImporter:
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 13438
+  packageName: Game Template
+  packageVersion: 3.2
+  assetPath: Assets/GameTemplate/Prefabs/Walls/BigBox_x10_y10_z10.prefab
+  uploadId: 316568

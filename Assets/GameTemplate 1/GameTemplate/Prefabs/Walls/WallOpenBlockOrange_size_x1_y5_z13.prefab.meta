@@ -1,0 +1,13 @@
+fileFormatVersion: 2
+guid: d0bfbf6629575f84b95a393ef1374735
+NativeFormatImporter:
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 13438
+  packageName: Game Template
+  packageVersion: 3.2
+  assetPath: Assets/GameTemplate/Prefabs/Walls/WallOpenBlockOrange_size_x1_y5_z13.prefab
+  uploadId: 316568

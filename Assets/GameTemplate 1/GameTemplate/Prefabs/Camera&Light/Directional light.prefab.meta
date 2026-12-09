@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 6651b1e5b3c715241a0abb0cc9a6bee6
+timeCreated: 1431451555
+licenseType: Store
+NativeFormatImporter:
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 13438
+  packageName: Game Template
+  packageVersion: 3.2
+  assetPath: Assets/GameTemplate/Prefabs/Camera&Light/Directional light.prefab
+  uploadId: 316568

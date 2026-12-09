@@ -1,0 +1,16 @@
+fileFormatVersion: 2
+guid: d7f1e509733bb684ba415834c23f1a50
+timeCreated: 1492980639
+licenseType: Store
+NativeFormatImporter:
+  mainObjectFileID: 100100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 13438
+  packageName: Game Template
+  packageVersion: 3.2
+  assetPath: Assets/GameTemplate/Prefabs/Water.prefab
+  uploadId: 316568

@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: d749392611f298c40b789a1a05fcd00b
+timeCreated: 1484665376
+licenseType: Store
+DefaultImporter:
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 13438
+  packageName: Game Template
+  packageVersion: 3.2
+  assetPath: Assets/GameTemplate/Scenes/Scene_3.unity
+  uploadId: 316568

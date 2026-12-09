@@ -1,0 +1,16 @@
+fileFormatVersion: 2
+guid: 41c3272dc2819d34e994a523a30bf1d7
+MonoImporter:
+  serializedVersion: 2
+  defaultReferences: []
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 13438
+  packageName: Game Template
+  packageVersion: 3.2
+  assetPath: Assets/GameTemplate/Effects/Water/Water/Scripts/SpecularLighting.cs
+  uploadId: 316568

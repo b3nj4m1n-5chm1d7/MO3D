@@ -1,0 +1,16 @@
+fileFormatVersion: 2
+guid: 811fa337339384c41ae3a482732c2d15
+timeCreated: 1493121130
+licenseType: Store
+NativeFormatImporter:
+  mainObjectFileID: 100100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 13438
+  packageName: Game Template
+  packageVersion: 3.2
+  assetPath: Assets/GameTemplate/Prefabs/Combined Elements/Bunker_2.prefab
+  uploadId: 316568

@@ -1,0 +1,16 @@
+fileFormatVersion: 2
+guid: fb929bb6096f1114f9fc1b99f236103c
+timeCreated: 1493121027
+licenseType: Store
+NativeFormatImporter:
+  mainObjectFileID: 100100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 13438
+  packageName: Game Template
+  packageVersion: 3.2
+  assetPath: Assets/GameTemplate/Prefabs/Combined Elements/Tunnel_1.prefab
+  uploadId: 316568

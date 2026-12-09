@@ -1,0 +1,13 @@
+fileFormatVersion: 2
+guid: 1c561a2de0984334c98683612823f746
+NativeFormatImporter:
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 13438
+  packageName: Game Template
+  packageVersion: 3.2
+  assetPath: Assets/GameTemplate/Prefabs/Walls/WallGrey_size_x5_y5_z5.prefab
+  uploadId: 316568

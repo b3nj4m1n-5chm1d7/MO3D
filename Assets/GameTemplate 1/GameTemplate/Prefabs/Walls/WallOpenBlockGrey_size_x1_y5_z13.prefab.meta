@@ -1,0 +1,13 @@
+fileFormatVersion: 2
+guid: d152341492147a44995adc200b437f8c
+NativeFormatImporter:
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 13438
+  packageName: Game Template
+  packageVersion: 3.2
+  assetPath: Assets/GameTemplate/Prefabs/Walls/WallOpenBlockGrey_size_x1_y5_z13.prefab
+  uploadId: 316568

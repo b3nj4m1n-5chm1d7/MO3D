@@ -1,0 +1,13 @@
+fileFormatVersion: 2
+guid: 2d1800a38a9d70e42877375c37194f69
+NativeFormatImporter:
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 13438
+  packageName: Game Template
+  packageVersion: 3.2
+  assetPath: Assets/GameTemplate/Prefabs/Ground/PlatformHoleEnterence_size_x8_y0.5_z8.prefab
+  uploadId: 316568

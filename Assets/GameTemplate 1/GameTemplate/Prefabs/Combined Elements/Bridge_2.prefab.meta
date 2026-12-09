@@ -1,0 +1,16 @@
+fileFormatVersion: 2
+guid: 8a20e487fc239fc46bca516c1e4a4401
+timeCreated: 1493120772
+licenseType: Store
+NativeFormatImporter:
+  mainObjectFileID: 100100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 13438
+  packageName: Game Template
+  packageVersion: 3.2
+  assetPath: Assets/GameTemplate/Prefabs/Combined Elements/Bridge_2.prefab
+  uploadId: 316568

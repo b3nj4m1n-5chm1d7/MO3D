@@ -1,0 +1,16 @@
+fileFormatVersion: 2
+guid: 2f38708290862204fac870822dfdf12e
+timeCreated: 1493121106
+licenseType: Store
+NativeFormatImporter:
+  mainObjectFileID: 100100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 13438
+  packageName: Game Template
+  packageVersion: 3.2
+  assetPath: Assets/GameTemplate/Prefabs/Combined Elements/Platform_11.prefab
+  uploadId: 316568

@@ -1,0 +1,13 @@
+fileFormatVersion: 2
+guid: 13d110928d945e84a9ccad2a32936eaf
+NativeFormatImporter:
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 13438
+  packageName: Game Template
+  packageVersion: 3.2
+  assetPath: Assets/GameTemplate/Prefabs/Walls/WallCurvedGrey_size_x6_y5_z6.prefab
+  uploadId: 316568

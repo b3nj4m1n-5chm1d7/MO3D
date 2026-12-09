@@ -1,0 +1,13 @@
+fileFormatVersion: 2
+guid: dfec99d4ffcdeda40a7d11652d9780fa
+NativeFormatImporter:
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 13438
+  packageName: Game Template
+  packageVersion: 3.2
+  assetPath: Assets/GameTemplate/Prefabs/Walls/WallOrange_size_x5_y5_z5.prefab
+  uploadId: 316568

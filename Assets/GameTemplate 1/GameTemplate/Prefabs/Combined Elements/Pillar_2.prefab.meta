@@ -1,0 +1,16 @@
+fileFormatVersion: 2
+guid: 32509945332d4324aac178bcd942795b
+timeCreated: 1493121771
+licenseType: Store
+NativeFormatImporter:
+  mainObjectFileID: 100100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 13438
+  packageName: Game Template
+  packageVersion: 3.2
+  assetPath: Assets/GameTemplate/Prefabs/Combined Elements/Pillar_2.prefab
+  uploadId: 316568

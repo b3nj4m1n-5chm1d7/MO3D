@@ -1,0 +1,13 @@
+fileFormatVersion: 2
+guid: a7efea07fc36e214294d0c580dbc4117
+NativeFormatImporter:
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 13438
+  packageName: Game Template
+  packageVersion: 3.2
+  assetPath: Assets/GameTemplate/Materials/M_GridLightGreyDarkLines.mat
+  uploadId: 316568

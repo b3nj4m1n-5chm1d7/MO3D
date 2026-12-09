@@ -1,0 +1,13 @@
+fileFormatVersion: 2
+guid: 870a2487428d94c4e86c83c837fa3616
+NativeFormatImporter:
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 13438
+  packageName: Game Template
+  packageVersion: 3.2
+  assetPath: Assets/GameTemplate/Prefabs/Ground/Platform_size_x6_y0.5_z6.prefab
+  uploadId: 316568

@@ -1,0 +1,16 @@
+fileFormatVersion: 2
+guid: 9b52ef21ad2a22a4bbdffbeb2b777f23
+MonoImporter:
+  serializedVersion: 2
+  defaultReferences: []
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 13438
+  packageName: Game Template
+  packageVersion: 3.2
+  assetPath: Assets/GameTemplate/Effects/Water/Water/Scripts/WaterTile.cs
+  uploadId: 316568

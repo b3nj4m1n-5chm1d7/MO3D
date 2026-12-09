@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 6b66b10ae6b51684196b3391470fdea8
+timeCreated: 1431362115
+licenseType: Store
+NativeFormatImporter:
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 13438
+  packageName: Game Template
+  packageVersion: 3.2
+  assetPath: Assets/GameTemplate/Materials/Extra/Ground.mat
+  uploadId: 316568

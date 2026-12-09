@@ -1,0 +1,13 @@
+fileFormatVersion: 2
+guid: f7946b66ac43c1844a19e8166615d73c
+NativeFormatImporter:
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 13438
+  packageName: Game Template
+  packageVersion: 3.2
+  assetPath: Assets/GameTemplate/Prefabs/Ground/GroundBigLightGrey_size_x10_y_1_z10.prefab
+  uploadId: 316568
