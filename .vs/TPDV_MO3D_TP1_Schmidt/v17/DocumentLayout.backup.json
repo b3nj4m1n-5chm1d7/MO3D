@@ -1,102 +1,12 @@
 {
   "Version": 1,
   "WorkspaceRootPath": "C:\\Users\\Desktop\\TPDV_MO3D_TP1_Schmidt\\",
-  "Documents": [
-    {
-      "AbsoluteMoniker": "D:0:0:{0A346643-60C7-C488-DB38-6F876E20FE25}|Assembly-CSharp.csproj|c:\\users\\desktop\\tpdv_mo3d_tp1_schmidt\\assets\\gametemplate 1\\gametemplate\\effects\\water\\water\\shaders\\waterurp.shader||{3B902123-F8A7-4915-9F01-361F908088D0}",
-      "RelativeMoniker": "D:0:0:{0A346643-60C7-C488-DB38-6F876E20FE25}|Assembly-CSharp.csproj|solutionrelative:assets\\gametemplate 1\\gametemplate\\effects\\water\\water\\shaders\\waterurp.shader||{3B902123-F8A7-4915-9F01-361F908088D0}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{0A346643-60C7-C488-DB38-6F876E20FE25}|Assembly-CSharp.csproj|c:\\users\\desktop\\tpdv_mo3d_tp1_schmidt\\assets\\gametemplate 1\\gametemplate\\effects\\water\\water\\shaders\\fxwaterpro.shader||{3B902123-F8A7-4915-9F01-361F908088D0}",
-      "RelativeMoniker": "D:0:0:{0A346643-60C7-C488-DB38-6F876E20FE25}|Assembly-CSharp.csproj|solutionrelative:assets\\gametemplate 1\\gametemplate\\effects\\water\\water\\shaders\\fxwaterpro.shader||{3B902123-F8A7-4915-9F01-361F908088D0}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{0A346643-60C7-C488-DB38-6F876E20FE25}|Assembly-CSharp.csproj|C:\\Users\\Desktop\\TPDV_MO3D_TP1_Schmidt\\assets\\gametemplate 1\\gametemplate\\effects\\water\\water\\scripts\\water.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{0A346643-60C7-C488-DB38-6F876E20FE25}|Assembly-CSharp.csproj|solutionrelative:assets\\gametemplate 1\\gametemplate\\effects\\water\\water\\scripts\\water.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{0A346643-60C7-C488-DB38-6F876E20FE25}|Assembly-CSharp.csproj|C:\\Users\\Desktop\\TPDV_MO3D_TP1_Schmidt\\assets\\gametemplate 1\\gametemplate\\effects\\water\\water\\scripts\\waterbase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{0A346643-60C7-C488-DB38-6F876E20FE25}|Assembly-CSharp.csproj|solutionrelative:assets\\gametemplate 1\\gametemplate\\effects\\water\\water\\scripts\\waterbase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{0A346643-60C7-C488-DB38-6F876E20FE25}|Assembly-CSharp.csproj|C:\\Users\\Desktop\\TPDV_MO3D_TP1_Schmidt\\assets\\gametemplate 1\\gametemplate\\effects\\water\\water\\scripts\\planarreflection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{0A346643-60C7-C488-DB38-6F876E20FE25}|Assembly-CSharp.csproj|solutionrelative:assets\\gametemplate 1\\gametemplate\\effects\\water\\water\\scripts\\planarreflection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    }
-  ],
+  "Documents": [],
   "DocumentGroupContainers": [
     {
       "Orientation": 0,
       "VerticalTabListWidth": 256,
-      "DocumentGroups": [
-        {
-          "DockedWidth": 200,
-          "SelectedChildIndex": 0,
-          "Children": [
-            {
-              "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "WaterURP.shader",
-              "DocumentMoniker": "C:\\Users\\Desktop\\TPDV_MO3D_TP1_Schmidt\\Assets\\GameTemplate 1\\GameTemplate\\Effects\\Water\\Water\\Shaders\\WaterURP.shader",
-              "RelativeDocumentMoniker": "Assets\\GameTemplate 1\\GameTemplate\\Effects\\Water\\Water\\Shaders\\WaterURP.shader",
-              "ToolTip": "C:\\Users\\Desktop\\TPDV_MO3D_TP1_Schmidt\\Assets\\GameTemplate 1\\GameTemplate\\Effects\\Water\\Water\\Shaders\\WaterURP.shader",
-              "RelativeToolTip": "Assets\\GameTemplate 1\\GameTemplate\\Effects\\Water\\Water\\Shaders\\WaterURP.shader",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAGkAAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.002777|",
-              "WhenOpened": "2026-12-09T03:09:50.606Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "FXWaterPro.shader",
-              "DocumentMoniker": "C:\\Users\\Desktop\\TPDV_MO3D_TP1_Schmidt\\Assets\\GameTemplate 1\\GameTemplate\\Effects\\Water\\Water\\Shaders\\FXWaterPro.shader",
-              "RelativeDocumentMoniker": "Assets\\GameTemplate 1\\GameTemplate\\Effects\\Water\\Water\\Shaders\\FXWaterPro.shader",
-              "ToolTip": "C:\\Users\\Desktop\\TPDV_MO3D_TP1_Schmidt\\Assets\\GameTemplate 1\\GameTemplate\\Effects\\Water\\Water\\Shaders\\FXWaterPro.shader",
-              "RelativeToolTip": "Assets\\GameTemplate 1\\GameTemplate\\Effects\\Water\\Water\\Shaders\\FXWaterPro.shader",
-              "ViewState": "AgIAAJcAAAAAAAAAAAAAAKIAAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.002777|",
-              "WhenOpened": "2026-12-09T03:06:15.32Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "WaterBase.cs",
-              "DocumentMoniker": "C:\\Users\\Desktop\\TPDV_MO3D_TP1_Schmidt\\Assets\\GameTemplate 1\\GameTemplate\\Effects\\Water\\Water\\Scripts\\WaterBase.cs",
-              "RelativeDocumentMoniker": "Assets\\GameTemplate 1\\GameTemplate\\Effects\\Water\\Water\\Scripts\\WaterBase.cs",
-              "ToolTip": "C:\\Users\\Desktop\\TPDV_MO3D_TP1_Schmidt\\Assets\\GameTemplate 1\\GameTemplate\\Effects\\Water\\Water\\Scripts\\WaterBase.cs",
-              "RelativeToolTip": "Assets\\GameTemplate 1\\GameTemplate\\Effects\\Water\\Water\\Scripts\\WaterBase.cs",
-              "ViewState": "AgIAADwAAAAAAAAAAAAAAE0AAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-09T03:03:45.625Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 4,
-              "Title": "PlanarReflection.cs",
-              "DocumentMoniker": "C:\\Users\\Desktop\\TPDV_MO3D_TP1_Schmidt\\Assets\\GameTemplate 1\\GameTemplate\\Effects\\Water\\Water\\Scripts\\PlanarReflection.cs",
-              "RelativeDocumentMoniker": "Assets\\GameTemplate 1\\GameTemplate\\Effects\\Water\\Water\\Scripts\\PlanarReflection.cs",
-              "ToolTip": "C:\\Users\\Desktop\\TPDV_MO3D_TP1_Schmidt\\Assets\\GameTemplate 1\\GameTemplate\\Effects\\Water\\Water\\Scripts\\PlanarReflection.cs",
-              "RelativeToolTip": "Assets\\GameTemplate 1\\GameTemplate\\Effects\\Water\\Water\\Scripts\\PlanarReflection.cs",
-              "ViewState": "AgIAAA0BAAAAAAAAAAAAABsBAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-09T02:48:56.568Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "Water.cs",
-              "DocumentMoniker": "C:\\Users\\Desktop\\TPDV_MO3D_TP1_Schmidt\\Assets\\GameTemplate 1\\GameTemplate\\Effects\\Water\\Water\\Scripts\\Water.cs",
-              "RelativeDocumentMoniker": "Assets\\GameTemplate 1\\GameTemplate\\Effects\\Water\\Water\\Scripts\\Water.cs",
-              "ToolTip": "C:\\Users\\Desktop\\TPDV_MO3D_TP1_Schmidt\\Assets\\GameTemplate 1\\GameTemplate\\Effects\\Water\\Water\\Scripts\\Water.cs",
-              "RelativeToolTip": "Assets\\GameTemplate 1\\GameTemplate\\Effects\\Water\\Water\\Scripts\\Water.cs",
-              "ViewState": "AgIAAMQAAAAAAAAAAAAYwN8AAAAJAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-09T02:45:21.346Z"
-            }
-          ]
-        }
-      ]
+      "DocumentGroups": []
     }
   ]
 }
